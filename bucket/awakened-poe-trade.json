@@ -1,12 +1,12 @@
 {
-    "version": "3.30.102",
+    "version": "3.30.103",
     "description": "Path of Exile trading app for price checking.",
     "homepage": "https://snosme.github.io/awakened-poe-trade/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.102/Awakened-PoE-Trade-3.30.102.exe#/dl.7z",
-            "hash": "ffc9123361e42013e18d05e5bcd35af335a025557d46a4d21b90b09c467dedb4"
+            "url": "https://github.com/SnosMe/awakened-poe-trade/releases/download/v3.30.103/Awakened-PoE-Trade-3.30.103.exe#/dl.7z",
+            "hash": "567375cf9ed2ea39c835fb154cfd6e1369481024eb4197784f793fe388a1fa58"
         }
     },
     "pre_install": [
