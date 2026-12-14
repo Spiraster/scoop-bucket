@@ -4,7 +4,7 @@
     "homepage": "https://www.autohotkey.com/",
     "license": "GPL-2.0-or-later",
     "url": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34.zip",
-    "hash": "51739690444637d4a7295e6a275ee5fdfd4bce47fe82eb9f30999e9d642e09fb",
+    "hash": "a7e5459aff855adb13a82243921c3d19ac773f2b531ce0bcb0eeacd82e20ee41",
     "extract_to": "temp",
     "pre_install": [
         "'AutoHotkey64.exe', 'UX\\WindowSpy.ahk' | % {",
