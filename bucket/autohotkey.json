@@ -1,10 +1,10 @@
 {
-    "version": "2.0.34",
+    "version": "2.0.35",
     "description": "Macro and automation scripting utility",
     "homepage": "https://www.autohotkey.com/",
     "license": "GPL-2.0-or-later",
-    "url": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.34/AutoHotkey_2.0.34.zip",
-    "hash": "a7e5459aff855adb13a82243921c3d19ac773f2b531ce0bcb0eeacd82e20ee41",
+    "url": "https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.35/AutoHotkey_2.0.35.zip",
+    "hash": "d7f5b40cfadcdab20cf3f1534d0a27bc7cc1a269731e4c4dad8525ca018f1e45",
     "extract_to": "temp",
     "pre_install": [
         "'AutoHotkey64.exe', 'UX\\WindowSpy.ahk' | % {",
